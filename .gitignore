@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.venv/
+venv/
+
+# Generated audiobook files
+*_MP3/
+*.mp3
+*.m4b
+cover.jpg
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
