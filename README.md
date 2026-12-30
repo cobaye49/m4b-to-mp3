@@ -62,7 +62,7 @@ On Windows, use `python` instead of `python3` if necessary.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/m4b-to-mp3.git
+git clone https://github.com/cobaye49/m4b-to-mp3.git
 ```
 
 Enter the project directory:
